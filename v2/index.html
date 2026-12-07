@@ -19,11 +19,11 @@ theorem OMA.solution : type_of% @NavierStokes.navier_stokes_existence_and_smooth
 <div class="hero">
   <div>
     <p class="big">≈650<small>years</small></p>
-    <p class="bigcap">Time to fully resolve one airliner wing. <a href="https://link.springer.com/chapter/10.1007/978-3-030-48340-1_29" target="_blank" rel="noreferrer">DLR, 2020</a></p>
+    <p class="bigcap">Time to simulate one airliner wing at take-off, turbulence fully resolved, on a ~5-million-core supercomputer. <a href="https://link.springer.com/chapter/10.1007/978-3-030-48340-1_29" target="_blank" rel="noreferrer">DLR, 2020</a></p>
   </div>
   <div class="hook">
     <h3>Used every day. Still unproved in 3D.</h3>
-    <p>A proof would settle whether 3D fluid flows stay smooth.</p>
+    <p>A proof would settle whether 3D fluid flows stay smooth forever or can break down — the mathematical ground under every aircraft, forecast and turbine simulation.</p>
   </div>
 </div>
 
@@ -31,24 +31,33 @@ theorem OMA.solution : type_of% @NavierStokes.navier_stokes_existence_and_smooth
   <article class="card">
     <svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 28 C14 18 30 16 44 26 C30 31 14 32 4 28 Z"/><path d="M4 12 C16 9 32 9 44 14"/><path d="M4 40 C16 41 32 41 44 38"/></svg>
     <p class="fig">2%</p>
+    <p class="unit">spread between three high-fidelity codes on a wing’s maximum lift</p>
     <h4>Aircraft design</h4>
-    <p class="sent">Three codes now agree on a wing’s maximum lift.</p>
-    <p class="src"><a href="https://www.cfd2030.com/Aviation24/CFD-2030-Aviation-2024-Malik-10-Years-Since-CFD-Vision-2030.pdf" target="_blank" rel="noreferrer">NASA, 2024 ↗</a></p>
+    <p class="sent">Three codes now agree on an airliner wing’s maximum lift within 2%, a step toward certifying designs with less wind-tunnel time.</p>
+    <p class="src"><a href="https://www.cfd2030.com/Aviation24/CFD-2030-Aviation-2024-Malik-10-Years-Since-CFD-Vision-2030.pdf" target="_blank" rel="noreferrer">NASA Langley, 2024 ↗</a></p>
   </article>
   <article class="card">
     <svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M13 32 a8 8 0 0 1 1-16 a10 10 0 0 1 19 3 a7 7 0 0 1-1 13 Z"/><path d="M16 38 l-2 5 M24 38 l-2 5 M32 38 l-2 5"/></svg>
     <p class="fig">+1 day</p>
+    <p class="unit">of useful forecast range gained per decade</p>
     <h4>Weather and climate</h4>
-    <p class="sent">Forecast skill has gained about a day per decade.</p>
-    <p class="src"><a href="https://www.nature.com/articles/nature14956" target="_blank" rel="noreferrer">Nature, 2015 ↗</a></p>
+    <p class="sent">Global weather models integrate these equations every day, and today’s 6-day forecast matches the 5-day forecast of ten years ago.</p>
+    <p class="src"><a href="https://www.nature.com/articles/nature14956" target="_blank" rel="noreferrer">Bauer et al., Nature, 2015 ↗</a></p>
   </article>
   <article class="card">
     <svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="3"/><g><path d="M24 21 C22 12 27 6 33 8 C33 14 29 19 26 21 Z"/></g><g transform="rotate(120 24 24)"><path d="M24 21 C22 12 27 6 33 8 C33 14 29 19 26 21 Z"/></g><g transform="rotate(240 24 24)"><path d="M24 21 C22 12 27 6 33 8 C33 14 29 19 26 21 Z"/></g></svg>
     <p class="fig">100 billion</p>
+    <p class="unit">degrees of freedom in one GE fan-blade simulation</p>
     <h4>Engines and turbines</h4>
-    <p class="sent">A GE fan-blade simulation used in practical design.</p>
-    <p class="src"><a href="https://www.cfd2030.com/Aviation24/CFD-2030-Aviation-2024-Malik-10-Years-Since-CFD-Vision-2030.pdf" target="_blank" rel="noreferrer">NASA, 2024 ↗</a></p>
+    <p class="sent">GE simulated a fan blade at that scale, perhaps the first turbulence-resolving simulation used in a practical engine design.</p>
+    <p class="src"><a href="https://www.cfd2030.com/Aviation24/CFD-2030-Aviation-2024-Malik-10-Years-Since-CFD-Vision-2030.pdf" target="_blank" rel="noreferrer">NASA Langley, 2024 ↗</a></p>
   </article>
+</div>
+
+<div class="strip" aria-label="Today versus if solved">
+  <div class="box"><span class="k">Today</span> Approximate simulations — turbulence models, checked against tests.</div>
+  <div class="arrow" aria-hidden="true">→</div>
+  <div class="box solved"><span class="k">If solved</span> A proven foundation — whether 3D solutions exist and stay smooth.</div>
 </div>
 
 <details class="more">
@@ -69,10 +78,6 @@ theorem OMA.solution : type_of% @NavierStokes.navier_stokes_existence_and_smooth
         <li>Weather range, which is also limited by errors in the initial conditions growing over time.</li>
         <li>Everyday practice: turbulence models will remain the working tool.</li>
       </ul>
-    </div>
-    <div class="wide">
-      <h5>Today and if solved</h5>
-      <ul><li>Today, engineers run approximate simulations with turbulence models, calibrated and checked against tests. A solution would give a proven foundation: a definitive answer on whether 3D solutions exist and stay smooth. It would not replace those models as the everyday tool.</li></ul>
     </div>
     <div class="wide">
       <h5>Status on this site</h5>
